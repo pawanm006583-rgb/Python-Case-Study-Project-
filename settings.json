@@ -1,0 +1,6 @@
+{
+  "root_paths": ["./test_folder"],
+  "hash_algorithm": "sha256",
+  "min_file_size_bytes": 1,
+  "follow_symlinks": false
+}
